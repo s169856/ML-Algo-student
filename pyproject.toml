@@ -7,7 +7,6 @@ dependencies = [
     "numpy>=1.26",
     "pandas>=2.2",
     "scipy>=1.15",
-
     # ML basics
     "scikit-learn>=1.6,<2.0",
     "xgboost>=2.0,<3.0",
@@ -27,10 +26,12 @@ dependencies = [
     # Recommender systems (week 8, ALS / implicit feedback)
     "implicit>=0.7",
     "h5py>=3.8",
-
     # Utilities
     "tqdm>=4.66,<4.68",
     "requests>=2.31,<2.33",
+    "nltk>=3.10.4",
+    "gensim>=4.4.0",
+    "wordcloud>=1.9.6",
 ]
 
 [dependency-groups]
