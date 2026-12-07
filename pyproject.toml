@@ -26,8 +26,6 @@ dependencies = [
     # Recommender systems (week 8, ALS / implicit feedback)
     "implicit>=0.7",
     "h5py>=3.8",
-<<<<<<< HEAD
-=======
 
     # NLP (week 10, word embeddings & RAG)
     "nltk>=3.8",
@@ -38,7 +36,6 @@ dependencies = [
     "sentence-transformers>=2.6,<3.0",
     "rank_bm25>=0.2",
 
->>>>>>> origin/main
     # Utilities
     "tqdm>=4.66,<4.68",
     "requests>=2.31,<2.33",
